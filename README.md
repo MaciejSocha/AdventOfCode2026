@@ -1,7 +1,7 @@
 # Advent Of Code 2026
 My [adventofcode.com/2026](https://adventofcode.com/2026) solutions for 2026 event!
 
-![Day01](https://img.shields.io/badge/Day1-Waiting-lightgrey.svg)
+![Day01](https://img.shields.io/badge/Day1-Done-green.svg)
 
 ![Day02](https://img.shields.io/badge/Day2-Waiting-lightgrey.svg)
 
